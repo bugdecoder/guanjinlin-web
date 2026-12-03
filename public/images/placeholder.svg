@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#e9e4d9"/>
+  <g stroke="#201d18" stroke-opacity="0.12">
+    <path d="M0 150h1200M0 300h1200M0 450h1200M0 600h1200M0 750h1200"/>
+    <path d="M150 0v900M300 0v900M450 0v900M600 0v900M750 0v900M900 0v900M1050 0v900"/>
+  </g>
+  <text x="80" y="480" fill="#201d18" font-family="Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="bold" letter-spacing="4">GUANJINLIN</text>
+  <text x="80" y="525" fill="#6f6b63" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" letter-spacing="3">MACHINERY</text>
+  <rect x="80" y="560" width="80" height="4" fill="#f97316"/>
+</svg>
