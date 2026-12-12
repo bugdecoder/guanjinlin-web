@@ -114,6 +114,21 @@ export const home = {
   },
 } as const;
 
+export const walkingTractorMedia = {
+  image: {
+    src: "/images/walking-tractors/walking-tractor-range.webp",
+    alt: "Walking tractor range with matched ploughs, seeders, trailers and tillers",
+    label: "Walking tractor range",
+    meta: "8–22 HP",
+  },
+  video: {
+    id: "wYH9jzD4rXU",
+    href: "https://youtube.com/shorts/wYH9jzD4rXU",
+    title: "Guanjinlin walking tractor field demonstration",
+    label: "Field footage",
+  },
+} as const;
+
 export const faqItems = [
   {
     q: "Can you customize a machine for my market?",

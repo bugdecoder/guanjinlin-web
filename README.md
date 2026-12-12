@@ -2,7 +2,7 @@
 
 Static, English-only website for **Linyi Guanjinlin Machinery Equipment Co., Ltd.**, an independent agricultural machinery exporter in Linyi, Shandong.
 
-The site presents 25–300 HP four-wheel tractors, eight farm implement types, single- and double-row corn harvesters, walking tractors, micro tillers and single-cylinder diesel engines. Visitors can filter the range, build a multi-machine RFQ list and send an inquiry by form, email or WhatsApp.
+The site presents 25–300 HP four-wheel tractors, eight farm implement types, single-row corn harvesters and headers, walking tractors, micro tillers and single-cylinder diesel engines. Visitors can filter the range, build a multi-machine RFQ list and send an inquiry by form, email or WhatsApp.
 
 ## Stack
 
@@ -97,7 +97,7 @@ Brand colours: Machinery Orange `#F97316`, Ink `#080808`, Ivory `#F2EFE8`, Muted
 
 ## Image and content notes
 
-- Product images were exported from `docs/产品图册.psb` (2.7 GB Photoshop document) using `psd-tools`; the PSB is not committed to git.
+- Product images were exported from `docs/产品图册.psb` (2.7 GB Photoshop document) using `psd-tools`; the PSB is not committed to git. The walking tractor, diesel engine and corn harvester photos were supplied separately and cut out with macOS Vision. New master PNGs are git-ignored and not committed; only the WebP derivatives in `public/images/` are committed.
 - Some photos retain small machine decals. Product pages include a note that decals, paint and branding can be customized for OEM orders.
 - Specs are transcribed from the product catalog. Confirm the final configuration, model availability and prices before publishing or quoting.
 - Do not add customer logos, testimonials, certifications or export-country counts without verified evidence.

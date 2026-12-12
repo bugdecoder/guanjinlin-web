@@ -400,6 +400,66 @@ body {
       transform 200ms var(--ease);
   }
 
+  /* ————— Implement marquee ————— */
+
+  .implement-marquee {
+    position: relative;
+    overflow: hidden;
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 6%,
+      #000 94%,
+      transparent
+    );
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 6%,
+      #000 94%,
+      transparent
+    );
+  }
+
+  .implement-track {
+    display: flex;
+    width: max-content;
+    animation: implement-scroll 80s linear infinite;
+    will-change: transform;
+  }
+
+  .implement-marquee:hover .implement-track,
+  .implement-marquee:focus-within .implement-track {
+    animation-play-state: paused;
+  }
+
+  .implement-group {
+    display: flex;
+    gap: 16px;
+    padding-right: 16px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .implement-marquee {
+      overflow-x: auto;
+      mask-image: none;
+      -webkit-mask-image: none;
+      scrollbar-width: none;
+    }
+
+    .implement-marquee::-webkit-scrollbar {
+      display: none;
+    }
+
+    .implement-track {
+      animation: none;
+    }
+
+    .implement-group[aria-hidden="true"] {
+      display: none;
+    }
+  }
+
   /* ————— Header ————— */
 
   .site-header {
@@ -724,6 +784,12 @@ body {
 
   .arrow-link:hover {
     color: var(--orange);
+  }
+}
+
+@keyframes implement-scroll {
+  to {
+    transform: translateX(-50%);
   }
 }
 

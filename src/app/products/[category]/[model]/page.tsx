@@ -9,6 +9,9 @@ import { ProductGallery } from "@/components/ui/product-gallery";
 import { SpecTable } from "@/components/ui/spec-table";
 import { ProductJsonLd, BreadcrumbJsonLd } from "@/components/seo/json-ld";
 import { CtaBand } from "@/components/sections/cta-band";
+import { HarvesterMedia } from "@/components/sections/harvester-media";
+import { WalkingTractorAttachments } from "@/components/sections/walking-tractor-attachments";
+import { WalkingTractorMedia } from "@/components/sections/walking-tractor-media";
 import {
   featuredProducts,
   getCategory,
@@ -38,7 +41,13 @@ export async function generateMetadata({
   const { model } = await params;
   const product = getProduct(model);
   if (!product) return {};
-  const fullTitle = `${product.name} — ${product.hpLabel ?? "Agricultural Machinery"}`;
+  const hpSuffix =
+    product.hpLabel && !product.name.includes(product.hpLabel)
+      ? product.hpLabel
+      : null;
+  const fullTitle = hpSuffix
+    ? `${product.name} — ${hpSuffix}`
+    : product.name;
   // Keep the rendered title (template adds " | Guanjinlin") inside the SERP limit.
   const title =
     `${fullTitle} | Guanjinlin`.length > 60 ? product.name : fullTitle;
@@ -225,6 +234,17 @@ export default async function ProductPage({
           </div>
         </div>
       </section>
+
+      {product.category === "walking-tractors" && (
+        <>
+          <WalkingTractorMedia />
+          <WalkingTractorAttachments />
+        </>
+      )}
+
+      {product.category === "harvesters" && (
+        <HarvesterMedia productSlug={product.slug} productName={product.name} />
+      )}
 
       {relatedItems.length > 0 && (
         <section className="section">

@@ -39,5 +39,8 @@ next-env.d.ts
 # local legacy assets (superseded by public/ webp assets)
 /docs/legacy-images/
 
+# supplied product masters are kept local; only web derivatives are committed
+/docs/product-images-master/*.png
+
 # local wrangler state
 /.wrangler/
