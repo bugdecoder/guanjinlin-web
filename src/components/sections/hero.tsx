@@ -1,9 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { HeroCursorGrid } from "@/components/sections/hero-cursor-grid";
+import { HeroCutout } from "@/components/sections/hero-cutout";
 import { home } from "@/content/copy";
-import { site, whatsappHref } from "@/content/site";
+import { site } from "@/content/site";
 
 export function Hero() {
   return (
@@ -63,41 +63,12 @@ export function Hero() {
         </div>
 
         <div className="relative lg:col-span-5">
-          <div className="absolute -inset-6 border border-line/60" aria-hidden="true" />
-          <div className="relative border border-line-strong bg-panel p-2">
-            <div className="plate aspect-[4/3]">
-              <Image
-                src="/images/products/sd3004.webp"
-                alt={home.hero.imageAlt}
-                fill
-                preload
-                sizes="(min-width: 1024px) 42vw, 100vw"
-                className="object-contain p-2 sm:p-3"
-              />
-              <span className="absolute left-3 top-3 z-10 border border-white/15 bg-black/55 px-2 py-1 font-mono text-[9px] uppercase tracking-[0.16em] text-[#f2efe8]">
-                SD3004 · Flagship
-              </span>
-              <span className="absolute bottom-3 right-3 z-10 font-mono text-[9px] uppercase tracking-[0.16em] text-[#f2efe8]/55">
-                300 HP · 4WD
-              </span>
-            </div>
-          </div>
-
-          <div className="absolute -bottom-5 -left-3 border border-line bg-bg/95 px-4 py-3 backdrop-blur sm:-left-5">
-            <p className="label">Tractor range</p>
-            <p className="mt-1 font-mono text-xl text-ink sm:text-2xl">
-              25–300 <span className="text-sm text-orange">HP</span>
-            </p>
-          </div>
-
-          <a
-            href={whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="absolute -right-3 top-6 hidden border border-line bg-bg/95 px-3 py-2 font-mono text-[10px] uppercase tracking-[0.14em] text-muted backdrop-blur transition hover:border-orange hover:text-orange sm:block"
-          >
-            WhatsApp us
-          </a>
+          <HeroCutout
+            src={home.hero.image.src}
+            alt={home.hero.image.alt}
+            caption={home.hero.image.caption}
+            meta={home.hero.image.meta}
+          />
         </div>
       </div>
 

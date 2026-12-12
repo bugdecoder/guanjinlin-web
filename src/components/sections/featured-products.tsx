@@ -3,10 +3,26 @@ import { ArrowUpRight } from "lucide-react";
 import { ProductCard } from "@/components/ui/product-card";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { home } from "@/content/copy";
-import { featuredProducts } from "@/content/products";
+import { productBySlug } from "@/content/products";
+import type { Product } from "@/lib/types";
+
+// The homepage highlights the three export lines first, then the tractor and
+// tillage flagships.
+const homepageProductSlugs = [
+  "walking-tractor-12hp-101",
+  "walking-tractor-25hp-151",
+  "diesel-engine-8hp",
+  "diesel-engine-15-22hp",
+  "corn-harvester-4yz-1-bagging",
+  "corn-harvester-4yz-1-self-propelled",
+  "sd3004",
+  "offset-disc-harrow",
+];
 
 export function FeaturedProducts() {
-  const items = featuredProducts.slice(0, 4);
+  const items = homepageProductSlugs
+    .map((slug) => productBySlug.get(slug))
+    .filter((product): product is Product => product !== undefined);
 
   return (
     <section className="section border-y border-line bg-panel/20">

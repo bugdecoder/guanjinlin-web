@@ -10,7 +10,12 @@ export const home = {
     primaryCta: "Browse machines",
     secondaryCta: "Request a quote",
     chips: ["25–300 HP tractors", "8+ implement types", "OEM / ODM", "Spare-parts support"],
-    imageAlt: "Guanjinlin four-wheel tractor",
+    image: {
+      src: "/images/hero/walking-tractor-range.webp",
+      alt: "Guanjinlin walking tractor with matched ploughs, trailer, pump and tillers",
+      caption: "Walking tractor range",
+      meta: "8–22 HP",
+    },
   },
   stats: {
     heading: "A range built around real farm work",
@@ -24,7 +29,7 @@ export const home = {
   categories: {
     eyebrow: "The range",
     heading: "One source. The whole field.",
-    lede: "From compact orchard tractors to 300 HP heavy-duty units, with the implements to match. Choose a line to see the models and configurations.",
+    lede: "Walking tractors, diesel engines and corn harvesters lead the range, alongside 25–300 HP tractors and the implements to match. Choose a line to see the models and configurations.",
   },
   why: {
     eyebrow: "Why Guanjinlin",
@@ -52,7 +57,7 @@ export const home = {
   featured: {
     eyebrow: "Popular configurations",
     heading: "Machines buyers ask for first.",
-    lede: "A short list from the current range. Every machine can be configured for your market, linkage and working conditions.",
+    lede: "A short list led by walking tractors, diesel engines and corn harvesters, with the tractor and tillage flagships alongside. Every machine can be configured for your market, linkage and working conditions.",
     cta: "View all machines",
   },
   process: {
